@@ -1,0 +1,8 @@
+# Python Calculator
+
+A calculator built in Python with two versions:
+- `calculator.py`: command-line calculator
+- `calculator_gui.py`: Tkinter GUI with black/light-blue and white/light-blue themes
+
+## Run
+    python calculator_gui.py
